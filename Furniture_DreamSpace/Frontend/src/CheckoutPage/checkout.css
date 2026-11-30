@@ -1,0 +1,242 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0; padding: 20px;
+}
+
+
+.back-nav {
+    max-width: 1150px;
+    margin: 10px auto 20px auto; 
+    padding: 0 10px;
+}
+
+.back-nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.back-nav a i {
+    font-size: 12px;
+}
+
+.back-nav a:hover {
+    color: #e67e22; 
+    transform: translateX(-5px); 
+}
+
+@media (max-width: 768px) {
+    .back-nav {
+        margin: 5px 15px 15px 15px;
+    }
+}
+
+.checkout-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1.1fr;
+    gap: 20px;
+}
+
+.card {
+    background: white; padding: 20px;
+    border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+h3 { 
+    margin-top: 0; 
+    border-bottom: 1px solid #eee; 
+    padding-bottom: 10px; 
+    font-size: 1.1rem; 
+}
+
+.input-row { 
+    display: flex; 
+    gap: 10px; 
+}
+
+input, textarea {
+    width: 100%; 
+    padding: 12px; 
+    margin-bottom: 10px;
+    border: 1px solid #ddd; 
+    border-radius: 6px; 
+    font-size: 14px;
+}
+
+/* Payment Methods */
+.payment-methods { 
+    display: flex; 
+    gap: 10px; 
+}
+
+.pay-option {
+    flex: 1; 
+    border: 2px solid #eee; 
+    padding: 10px; 
+    border-radius: 10px;
+    cursor: pointer; 
+    text-align: center; 
+    position: relative;
+}
+
+.pay-option input { 
+    position: absolute; 
+    opacity: 0; 
+}
+
+.pay-option img { 
+    width: 35px; 
+    display: block; 
+    margin: auto; 
+}
+
+.pay-option span { 
+    font-size: 12px; 
+    font-weight: 600; 
+}
+
+.pay-option:has(input:checked) { 
+    border-color: #e67e22; 
+    background: #fffaf5; 
+}
+
+/* Product Row Alignment (Perfect Horizontal) */
+.prod-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+    gap: 10px;
+}
+
+.prod-details {
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    flex: 1.5;
+}
+
+.prod-details img {
+    width: 60px; 
+    height: 60px; 
+    border-radius: 8px; 
+    object-fit: cover;
+}
+
+.prod-name-price h4 { 
+    margin: 0; 
+    font-size: 14px; 
+    color: #333; 
+}
+
+.prod-name-price p { 
+    margin: 4px 0 0; 
+    font-weight: bold; 
+    color: #e67e22; 
+    font-size: 13px; 
+}
+
+/* Center: Max Min Buttons */
+.qty-section {
+    flex: 1; 
+    display: flex; 
+    justify-content: center;
+}
+
+.qty-control {
+    display: flex; 
+    align-items: center; 
+    background: #f1f1f1; 
+    border-radius: 6px; 
+    padding: 2px 6px;
+}
+
+.qty-btn {
+    border: none; 
+    background: none; 
+    font-size: 18px; 
+    font-weight: bold;
+    cursor: pointer; 
+    width: 30px; 
+    color: #333;
+}
+
+.qty-btn:hover { 
+    color: #e67e22; 
+}
+
+.qty-number { 
+    font-weight: bold; 
+    padding: 0 10px; 
+    min-width: 20px; 
+    text-align: center; 
+}
+
+/* End: Remove Button */
+.remove-section {
+    flex: 0.5; 
+    text-align: right;
+}
+
+.remove-btn {
+    background: none; 
+    border: none; 
+    color: #ff4d4d;
+    cursor: pointer; 
+    font-size: 18px; 
+    transition: 0.2s;
+}
+
+.remove-btn:hover { 
+    transform: scale(1.2); 
+}
+
+/* Billing */
+.bill-row { 
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 8px; 
+    font-size: 14px; 
+}
+
+.grand-total-row { 
+    font-size: 18px; 
+    font-weight: bold; 
+    border-top: 1px solid #eee; 
+    padding-top: 10px; 
+    margin-top: 10px; 
+}
+
+.free { 
+    color: green; 
+    font-weight: bold; 
+}
+
+.confirm-btn {
+    width: 100%; 
+    padding: 15px; 
+    background: #27ae60; 
+    color: white;
+    border: none; 
+    border-radius: 8px; 
+    font-weight: bold; 
+    font-size: 16px;
+    cursor: pointer; 
+    margin-top: 15px; 
+    transition: 0.3s;
+}
+.confirm-btn:hover { 
+    background: #219150; 
+}
+
+@media (max-width: 768px) { .checkout-container { grid-template-columns: 1fr; } }

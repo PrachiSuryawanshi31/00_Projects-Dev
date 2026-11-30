@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DreamSpace | Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <h2>Admin Panel</h2>
+            <button onclick="fetchData('orders')">View Product Orders</button>
+            <button onclick="fetchData('users')">View Registered Users</button>
+            <a href="../HomePage/index.html"><button class="logout-btn">Back to Site</button></a>
+        </aside>
+
+        <main class="content">
+            <h1 id="tableTitle">Select a category to view data</h1>
+            <div id="tableContainer" class="table-wrapper">
+                </div>
+        </main>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

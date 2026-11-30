@@ -1,0 +1,115 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif; 
+}
+
+header {
+    background: #b96c31; 
+    height: 80px; 
+    color: white;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.nav_links a { 
+    color: white; 
+    text-decoration: none; 
+    margin-left: 20px; 
+    font-weight: bold; 
+}
+
+.title_section { 
+    text-align: center; 
+    padding: 30px 0; 
+}
+
+.title_section h1 span { 
+    color: #ff4757; 
+}
+
+/* Grid settings to prevent "Zoom/Stretch" when only one item exists */
+.wishlist-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* Keeps item to the left */
+    gap: 25px;
+    padding: 0 5% 50px;
+}
+
+/* Fixed size card */
+.wish-card {
+    width: 280px; /* Fixed Width */
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #eee;
+}
+
+.wish-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.wish-info { 
+    padding: 15px; 
+    text-align: center; 
+}
+
+.wish-info h3 { 
+    font-size: 1.1rem; 
+    margin-bottom: 5px; 
+    color: #333; 
+}
+
+.wish-info .price { 
+    color: #b96c31; 
+    font-weight: bold; 
+    margin-bottom: 10px; 
+}
+
+.wish-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 15px 15px;
+}
+
+.btn-add-cart {
+    background: #b96c31; 
+    color: white; 
+    border: none;
+    padding: 10px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold;
+}
+
+.btn-remove {
+    background: #fff; 
+    color: #ff4757; 
+    border: 1px solid #ff4757;
+    padding: 8px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 0.9rem;
+}
+
+.btn-remove:hover { 
+    background: #ff4757; 
+    color: white; 
+}
+
+.empty-msg { 
+    width: 100%; 
+    text-align: center; 
+    padding-top: 50px; 
+    color: #888; 
+}

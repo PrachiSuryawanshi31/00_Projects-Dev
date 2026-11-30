@@ -1,0 +1,40 @@
+<div id="authModal" class="modal-overlay">
+    <div class="modal-content">
+        <div id="signupSection">
+            <h2 class="auth-title">Create Account</h2>
+            <p>Register to continue to Furniture DreamSpace.</p>
+            <form id="signupForm">
+                <input type="text" placeholder="Full Name" required class="auth-input">
+                <input type="email" id="s_email" placeholder="Email Address" required class="auth-input">
+                <input type="password" id="s_pass" placeholder="Create Password" required class="auth-input">
+                <span id="passError" style="color: #ff4d4d; font-size: 11px; display: none; margin-bottom: 10px; text-align: left; width: 100%;"></span>
+                <button type="submit" class="auth-btn">Create Account</button>
+            </form>
+            <p style="margin-top: 15px; font-size: 14px;">Already have an account? <a href="#" onclick="document.getElementById('signupSection').style.display='none'; document.getElementById('loginSection').style.display='block';" style="color: #a66a3a; font-weight: bold;">Sign In</a></p>
+        </div>
+
+        <div id="loginSection" style="display: none;">
+            <h2 class="auth-title">Sign In</h2>
+            <p>Welcome back! Please login.</p>
+            <form id="loginForm">
+                <input type="email" id="l_email" placeholder="Email Address" required class="auth-input">
+                <input type="password" id="l_pass" placeholder="Password" required class="auth-input">
+                
+                <select id="loginRole" class="auth-input" style="margin-bottom: 15px; cursor: pointer; background-color: #f9f9f9;">
+                    <option value="User" selected>Login as User</option>
+                    <option value="Admin">Login as Admin</option>
+                </select>
+
+                <button type="submit" class="auth-btn">Sign In</button>
+            </form>
+            <p style="margin-top: 15px; font-size: 14px;">Don't have an account? <a href="#" onclick="document.getElementById('loginSection').style.display='none'; document.getElementById('signupSection').style.display='block';" style="color: #a66a3a; font-weight: bold;">Register</a></p>
+        </div>
+    </div>
+</div>
+
+<div id="userProfileCard" class="profile-card" style="display: none;">
+    <div class="profile-info">
+        <div class="user-avatar">👤</div>
+        <button onclick="logoutUser()" class="auth-btn" style="background: #e74c3c;">Logout</button>
+    </div>
+</div>

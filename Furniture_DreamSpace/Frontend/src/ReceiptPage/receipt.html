@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Receipt | DreamSpace</title>
+    <link rel="stylesheet" href="receipt.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="receipt-container" id="receipt-content">
+        <div class="header">
+            <h1>Dream<span>Space</span></h1>
+            <p>Order Receipt</p>
+        </div>
+        <hr>
+        <div class="details">
+            <p><strong>Order ID:</strong> <span id="res-order-id"></span></p>
+            <p><strong>Date:</strong> <span id="res-date"></span></p>
+            <p><strong>Customer:</strong> <span id="res-name"></span></p>
+            <p><strong>Address:</strong> <span id="res-address"></span></p>
+        </div>
+        <table class="items-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="res-items"></tbody>
+        </table>
+        <div class="total-section">
+            <h3>Total Amount: <span id="res-total"></span></h3>
+        </div>
+    </div>
+
+    <div class="actions">
+        <button onclick="savePDF()" class="btn-download">Download Receipt (PDF)</button>
+        <button onclick="goToHome()" class="btn-home">Back to Home</button>
+    </div>
+
+    <script src="receipt.js"></script>
+</body>
+</html>
